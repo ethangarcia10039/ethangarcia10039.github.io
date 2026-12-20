@@ -1,6 +1,6 @@
 # Ethan Garcia — Personal Portfolio (CIS 101)
 
-A responsive personal webpage built with HTML, CSS, Bootstrap, and JavaScript for CIS 101. It introduces my education in Computer Science, technical skills, and hands-on hardware projects.
+A personal webpage I built with HTML, CSS, Bootstrap, and JavaScript for CIS 101. It introduces my education in Computer Science, technical skills, and hands-on hardware projects.
 
 ## Live Website
 - **Live Site:** https://ethangarcia10039.github.io/
